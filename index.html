@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VivaDecor - Interior Design</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body> 
+  <div class="main-container">
+    <header class="header">
+      <div class="header__container">
+        <a href="#" class="logo">
+          <img src="./icons/Logo_black.svg" alt="logo">
+        </a>
+
+      <button class="hamburger" aria-label="Menu">
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+      </button>
+
+        <nav class="nav">
+          <ul class="nav__list">
+            <li class="nav__item"><a href="#" class="nav__link nav__link--active">Home</a></li>
+            <li class="nav__item"><a href="#services" class="nav__link">Services</a></li>
+            <li class="nav__item"><a href="#newsletter" class="nav__link">Subscribe</a></li>
+            <li class="nav__item"><a href="#footer" class="nav__link">Support</a></li>
+            <li class="nav__item"><a href="#" class="nav__link-sign">Sign Up</a></li>
+          </ul>
+        </nav>
+        <a href="#" class="button">Sign Up</a>
+      </div>
+    </header>
+    <section class="hero">
+      <div class="hero__container">
+        <div class="hero__content">
+          <h1 class="hero__title">Interior Design</h1>
+          <p class="hero__description">Step into a world where the art of interior design is meticulously crafted to bring together timeless elegance and cutting-edge modern innovation. Allowing you to transform your living spaces into the epitome of luxury and sophistication.</p>
+          <a href="#" class="button" id="startProject">Start Project</a>
+          <div class="hero__stats">
+            <div class="stat">
+              <span class="stat__number">400+</span>
+              <span class="stat__label">Project Complete</span>
+            </div>
+            <div class="stat">
+              <span class="stat__number">600+</span>
+              <span class="stat__label">Satisficed Clients</span>
+            </div>
+            <div class="stat">
+              <span class="stat__number">100+</span>
+              <span class="stat__label">Unique Styles</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero__images">
+          <div class="hero__image hero__image--top">
+            <img src="./img/ImageTop_hero.jpg" alt="Modern interior with pendant light">
+          </div>
+          <div class="hero__image hero__image--bottom">
+            <img src="./img/ImageBottom_hero.jpg" alt="Living room interior design">
+            <button class="hero__scroll-btn">  
+              <span class="scroll-icon">↓</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="services__container">
+        <div class="services__header">
+          <span class="services__line"></span>
+          <h2 class="services__title">Our Services</h2>
+        </div>
+        <div class="services__grid">
+          <article class="service-card">
+            <div class="service-card__icon">
+              <img src="./icons/Lighting design icon.svg" alt="Lighting design icon">
+            </div>
+            <div class="service-card__content">
+              <h3 class="service-card__title">Lighting Design</h3>
+              <p class="service-card__description">Achieve the perfect balance of ambient, task, and accent lighting for a functional atmosphere.</p>
+            </div>
+          </article>
+          
+          <article class="service-card">
+            <div class="service-card__icon">
+              <img src="./icons/Interior design icon.svg" alt="Interior design icon">
+            </div>
+            <div class="service-card__content">
+              <h3 class="service-card__title">Interior Design</h3>
+              <p class="service-card__description">From concept to completion, we oversee every detail to bring your vision to life efficiently.</p>
+            </div>
+          </article>
+          
+          <article class="service-card">
+            <div class="service-card__icon">
+              <img src="./icons/Outdoor design icon.svg" alt="Outdoor design icon">
+            </div>
+            <div class="service-card__content">
+              <h3 class="service-card__title">Outdoor Design</h3>
+              <p class="service-card__description">Celebrate the changing seasons with our seasonal outdoor decor services.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+<section class="dream">
+  <div class="dream__container">
+    <div class="dream__image">
+      <img src="./img/dreamImg.jpg" alt="Modern living room">
+    </div>
+    <div class="dream__content">
+      <h2 class="dream__title">Designing Your Dream With Brilliance</h2>
+      <p class="dream__description">Elevate your spaces with bespoke interior designs that reflect your unique style and aspirations, crafted with precision and brilliance for an unforgettable living experience</p>
+      <div class="accordion">
+
+        <div class="accordion__item">
+          <button class="accordion__header">
+            <span class="accordion__title">Living Room Interior Design</span>
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__content">
+            <p>Living room content here</p>
+          </div>
+        </div> 
+
+        <div class="accordion__item">
+          <button class="accordion__header">
+            <span class="accordion__title">Commercial Office Room Interior Design</span>
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__content">
+            <p>Office content here</p>
+          </div>
+        </div> 
+
+      </div> 
+      <a href="#" class="button button--secondary" id="learnMore">Learn More</a>
+    </div>
+  </div>
+</section>
+
+    <section class="steps">
+      <div class="steps__container">
+        <div class="steps__content">
+          <h2 class="steps__title">Designing Your Dream in Three Simple Steps</h2>
+          <div class="steps__list">
+            <article class="step">
+              <div class="step__icon">
+                <img src="./icons/rocket_icon.png" alt="rocket_icon">
+              </div>
+              <div class="step__text">
+                <h3 class="step__title">Start Project</h3>
+                <p class="step__description">Embark on your design adventure by initiating your project. Share your vision and set the stage for a bespoke design experience</p>
+              </div>
+            </article>
+            <article class="step">
+              <div class="step__icon">
+                <img src="./icons/lamp_icon.png" alt="lamp_icon">
+              </div>
+              <div class="step__text">
+                <h3 class="step__title">Craft</h3>
+                <p class="step__description">Collaborate closely to achieve design excellence refining your vision and crafting brilliance into every aspect of your space</p>
+              </div>
+            </article>
+            <article class="step">
+              <div class="step__icon">
+                <img src="./icons/ok_icon.png" alt="ok_icon">
+              </div>
+              <div class="step__text">
+                <h3 class="step__title">Execute</h3>
+                <p class="step__description">Witness your vision becoming a reality as we execute the design plan with precision. Celebrate the joy of your newly transformed space</p>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="steps__image">
+          <img src="./img/steps_img.jpg" alt="Modern interior with large windows">
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <div class="testimonials__container">
+        <div class="testimonials__slider">
+          <div class="testimonials__image-container">
+            <div class="testimonials__image-wrapper" id="sliderWrapper">
+              <img src="./img/testimonials__img.jpg" alt="Interior showcase" class="testimonials__slide">
+              <img src="./img/ImageTop_hero.jpg" alt="Interior showcase" class="testimonials__slide">
+              <img src="./img/steps_img.jpg" alt="Interior showcase" class="testimonials__slide">
+            </div>
+          </div>
+          <div class="testimonials__nav">
+            <button class="testimonials__nav-btn" id="prevBtn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </button>
+            <button class="testimonials__nav-btn" id="nextBtn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="testimonials__header">
+          <h2 class="testimonials__title">What Our Customers Say About Us</h2>
+        </div>
+        <div class="testimonials__cards">
+          <article class="testimonial-card">
+            <span class="testimonial-card__quote">            
+              <img src="./img/quotes.png" alt="quotes">
+            </span>
+            <p class="testimonial-card__text">Working with your design team was an absolute pleasure. The attention to detail and creativity exceeded my expectations. Thank you for making my home beautiful!</p>
+            <div class="testimonial-card__author">
+              <img src="./img/woman__photo.png" alt="Sophie Carter" class="testimonial-card__avatar">
+              <div class="testimonial-card__info">
+                <span class="testimonial-card__name">Sophie Carter</span>
+                <span class="testimonial-card__location">New York, USA</span>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <span class="testimonial-card__quote">
+              <img src="./img/quotes.png" alt="quotes">
+            </span>
+            <p class="testimonial-card__text">Exceptional service! From the initial consultation to the final reveal, your team demonstrated professionalism and a keen eye for design. Highly recommend!</p>
+            <div class="testimonial-card__author">
+              <img src="./img/man__photo.png" alt="James Bennett" class="testimonial-card__avatar">
+              <div class="testimonial-card__info">
+                <span class="testimonial-card__name">James Bennett</span>
+                <span class="testimonial-card__location">Toronto, Canada</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter" id="newsletter">
+      <div class="newsletter__container">
+        <h2 class="newsletter__title">Subscribe to Our Newsletter for Design Insights</h2>
+        <p class="newsletter__description">Be the first to discover trends, inspirations, and special offers as we bring the world of design directly to your inbox</p>
+        <div class="newsletter__form-wrapper">
+          <form class="newsletter__form">
+            <div class="newsletter__input-group">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <path d="M22 6l-10 7L2 6"/>
+              </svg>
+              <input type="email" class="newsletter__input" placeholder="Enter your email address">
+            </div>
+            <button type="submit" class="button button--primary newsletter__btn">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </div> 
+
+  <footer class="footer" id="footer">
+    <div class="main-container">
+      <div class="footer__container">
+        <div class="footer__brand">
+          <a href="#" class="logo logo--light">
+            <img src="./icons/Logo_white.svg" alt="">
+          </a>
+          <p class="footer__tagline">VivaDecor your premier destination for luxury and modern interior design</p>
+          <div class="social">
+            <a href="#" class="social__link">
+              <img src="./icons/Facebook.png" alt="facebook">
+            </a>
+            <a href="#" class="social__link">
+              <img src="./icons/X.png" alt="twitter">
+            </a>
+            <a href="#" class="social__link">
+              <img src="./icons/Instagram.png" alt="Instagram">
+            </a>
+            <a href="#" class="social__link">
+              <img src="./icons/Linkdin.png" alt="LinkedIn">
+            </a>
+          </div>
+        </div>
+        <div class="footer__columns">
+          <div class="footer__column">
+            <h4 class="footer__column-title">Our Services</h4>
+            <ul class="footer__list">
+              <li><a href="#" class="footer__link">Interior design</a></li>
+              <li><a href="#" class="footer__link">Outdoor design</a></li>
+              <li><a href="#" class="footer__link">Lightning design</a></li>
+              <li><a href="#" class="footer__link">Office design</a></li>
+            </ul>
+          </div>
+          <div class="footer__column">
+            <h4 class="footer__column-title">Our Services</h4>
+            <ul class="footer__list">
+              <li><a href="#" class="footer__link">Reviews</a></li>
+              <li><a href="#" class="footer__link">Careers</a></li>
+              <li><a href="#" class="footer__link">Pricing</a></li>
+              <li><a href="#" class="footer__link">Press inquires</a></li>
+            </ul>
+          </div>
+          <div class="footer__column">
+            <h4 class="footer__column-title">Our Services</h4>
+            <ul class="footer__list">
+              <li><a href="mailto:info@vivadecor.com" class="footer__link">info@vivadecor.com</a></li>
+              <li><span class="footer__address">Design Avenue Cityville, CA 90210 United States</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
